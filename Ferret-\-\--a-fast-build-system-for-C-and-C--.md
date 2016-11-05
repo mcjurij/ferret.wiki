@@ -9,4 +9,6 @@ external libraries etc.) and one for each directory called project.xml. Using th
 you can refer to another project.xml. Adding a file to the build is simple: You simply create it
 in a directory that has a project.xml file and it becomes part of the build. 
 
+Ferret is written in C++ and does not use any external library. 
+
 Stay tuned for more to come.
