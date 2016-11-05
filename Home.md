@@ -1,0 +1,14 @@
+Welcome to the ferret wiki!
+
+Ferret is a fast build system for C/C++ users. It runs under Linux only.
+
+A project with roughly 2100 C++ files (excluding headers) is build in around 4 minutes on a
+8 core machine. When the build is up to date, the answer to the question "what do I have to built now?"
+is given in about 1 second (when the file system cache is hot) for the same amount of files.
+
+Ferret reads its configuration from very simple XML files. One with global options (compiler flags,
+external libraries etc.) and one for each directory called project.xml. Using the sub-tag in a project.xml
+you can refer to another project.xml. Adding a file to the build is simple: You simple create it
+in a directory that has a project.xml file and it becomes part of the build. 
+
+Stay tuned for more to come.
