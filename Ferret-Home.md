@@ -12,3 +12,5 @@ in a directory that has a project.xml file and it becomes part of the build.
 Ferret is written in C++ and does not use any external library. 
 
 Stay tuned for more to come.
+
+[Getting started using the bazel example](Getting started) also shows how to bootstrap ferret.
