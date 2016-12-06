@@ -14,24 +14,26 @@ Paths may start with a slash.
 
 ## OBJDIR
 
-write all object files (*.o) to this directory. $compile_mode$ will
+Write all object files (*.o) to this directory tree. $compile_mode$ will
 be replaced by mode from either `-M`on the command line or FERRET_M.
 
 $proj_dir$ will be replaced with the directory part coming from the
-path where is project.xml resides.
+path where the project.xml resides.
 
 You can also use $compiler_version$ here if you compile with more
 than one compiler on the same machine.
 
 ## BINDIR
 
-write all executables to this directory. As above, you can
+Write all executables to this directory. As above, you can
 use $compile_mode$, $proj_dir$ and $compiler_version$ here.
 
 ## LIBDIR
 
 write all libraries to this directory. As above, you can
 use $compile_mode$, $proj_dir$ and $compiler_version$ here.
+
+In case LIBDIR isn't set, the value from BINDIR is being used.
 
 ## ferret options
 
