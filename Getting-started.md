@@ -1,0 +1,39 @@
+Please execute all of the following in a single terminal/shell.
+
+Download the master branch zip.
+
+    unzip ferret-master.zip
+    cd ferret-master
+
+Not all shells have HOSTNAME exported.
+
+    export HOSTNAME
+
+Bootstrap ferret and create a tar file.
+
+    ./bootstrap.sh
+
+    ./mkpkg.sh
+
+Now copy the tar file over to the bazel example.
+
+    cp ferret_build.tgz bazel_example/
+    cd bazel_example/
+    tar zxvf ferret_build.tgz
+
+Initialize ferret.
+
+    build/bin/ferret --init .
+
+Build utilizing two processors.
+    
+    build/bin/ferret -p 2
+
+Execute the bazel example:
+
+    LD_LIBRARY_PATH=bin/DEBUG/  bin/DEBUG/main
+
+This will print "Hello world" and in the next line the current date & time.
+
+Note, that if you'd change a source file (or add/delete a source file), all you had
+to do is the `build/bin/ferret -p 2` to get up-to-date.
