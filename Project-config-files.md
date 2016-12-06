@@ -1,0 +1,65 @@
+# Project XML configuration files
+
+Let's take a look at the bazel example to understand project XML files. They establish the
+connection between source files, libraries and executables. Thus they also specify what is
+called a target. A target can be a (shared) library or an executable. The default start
+project XML is `build/project.xml`. Project XML files are read recursively beginning with the
+default start or the one set via the `--proj` command line option.
+
+Note: XML headers are ignored and therefore not shown. Non-ascii characters are not allowed.
+
+The bazel example has three project.xml files:
+
+    build/project.xml
+    main/project.xml
+    lib/project.xml
+
+While this is the directory structure:
+
+    bazel_example/build
+    bazel_example/main
+    bazel_example/main/src
+    bazel_example/lib
+    bazel_example/lib/src
+
+Source code to be found in the `bazel_example/main/src` and `bazel_example/lib/src`
+directories. Ferret tries to compile everything that has a known extension.
+
+The start build/project.xml contains:
+
+    <project module="bazel_example" name="bazel_example">
+       <sub name="main" />
+    </project>
+
+There is no target defined. Nothing to compile here (no src sub-dir).
+It says it depends on the sub-project "main". The module and name attributes
+are mostly informatory.
+
+main/project.xml contains:
+
+    <project module="bazel_example" name="bazel_main" target="main" type="executable">
+       <sub name="lib" />
+    </project>
+
+It says that all files in main/src have to be compiled to produce the "main" target
+which is of type "executable". Further it depends on the sub-project "lib".
+
+lib/project.xml contains:
+
+    <project module="bazel_example" name="bazel_lib" target="bazellib" type="library">
+    </project>
+
+It says that all files in lib/src have to be compiled to produce the "bazellib" target
+which is of type "library", i.e. a shared library. The linker output is libbazellib.so. The lib
+prefix is fixed, but the ".so" extension is set in the platform XML (soext).
+
+As the "main" target depends on the "bazellib" target, ferret knows that it has to build
+the "bazellib" target first.
+
+Reading all project XML is always the first thing ferret does, combined with reading the contents
+of all src directories. From this information a single dependency graph is constructed.
+
+For static libraries you can set the type to "staticlib". But since using static libraries has
+become _very_ unusual, I see this as a legacy only feature and certainly do not recommend using
+it. The ".a" extension is set in the platform XML (staticext).
+
