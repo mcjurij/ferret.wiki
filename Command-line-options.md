@@ -33,7 +33,10 @@ exist and contain a start [project XML file](Project-config-files), a [platform 
 and a [build properties file](Build-properties-configuration).
 
 The option is sticky, since the `<base_dir>/ferret_db` directory tells ferret where the base
-directory is.
+directory is. Default compile mode used is "DEBUG".
+
+As an init run also creates/updates all dependency files, it might be a good idea
+to parallelize dependency file generation using the `-p <n>` option, see below.
 
 ## `-M <mode> <base_dir>`
 
@@ -43,8 +46,6 @@ For compile modes see the [platform XML file](Platform-config) page. Regarding t
 
 The option is sticky due to the reason given for the `--init` option above and because the
 compile mode is saved in the ferret db. 
-
-Default: "DEBUG"
 
 Build properties option: FERRET_M, Value: value string from compile_mode tag in platform_$HOSTNAME.xml
 
