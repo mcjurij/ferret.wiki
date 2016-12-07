@@ -42,10 +42,12 @@ A minimal platform XML will look like this. The XML header is ignored. Non-ascii
 * /platform/eflags, value attribute \: linker flags for building executables (type="executable")
 
 You can have as many compile modes as you want. The compile mode can be picked
-using `-M` on the command line, or by setting FERRET_M in the build properties (see also the build properties documentation). If neither are set, the compile mode is set to "DEBUG".
+using `-M` on the command line, or by setting FERRET_M in the build properties (see also the 
+[build properties](Build-properties-configuration) documentation). If neither are set, the compile mode is set to "DEBUG".
 
-Possible compile trait types are "executable", "library" and "staticlib". See also
-the project XML documentation.
+Possible compile trait types are "executable" and "library" (also "staticlib" but it's unusual). See also
+the [project XML](Project-config-files) documentation. Compile trait flags for "library"
+must always have the `-fPIC` compilation flag set (PIC=position independent code).
 
 By looking at the bazel example, you'll see that the cppflags are concatenated depending
 on the compile mode and compile trait, while /platform/cppflags are always present.
