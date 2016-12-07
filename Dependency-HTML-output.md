@@ -14,4 +14,8 @@ The index.html is the root (=start) node of the [projext XML](Project-config-fil
 You can navigate by jumping from one project XML node to the next, or by clicking
 on the source files to see the build dependencies between source files, libraries and executables.
 
+Click of the link of the index.html. The image below shows the project XML node "main":
 ![bazel main XML node](images/bazel_main_node.png)
+
+The image below shows the file node for "hello-world.cpp":
+![bazel hello-world.cpp node](images/bazel_file_node.png)
