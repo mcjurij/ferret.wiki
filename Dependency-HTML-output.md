@@ -10,11 +10,11 @@ it to HTML.
 Now, start a tiny web server (like thttpd) or use the file: protocol in your browser
 to load `bazel_example/ferret_html/index.html`.
 
-The index.html is the root (=start) node of the [projext XML](Project-config-files) structure.
+The index.html is the root (=start) node of the [project XML](Project-config-files) structure.
 You can navigate by jumping from one project XML node to the next, or by clicking
 on the source files to see the build dependencies between source files, libraries and executables.
 
-Click of the link of the index.html. The image below shows the project XML node "main":
+Click on the link to the "main" node. You'll see the project XML node "main":
 ![bazel main XML node](images/bazel_main_node.png)
 
 The image below shows the file node for "hello-world.cpp":
