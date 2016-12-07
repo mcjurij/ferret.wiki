@@ -84,9 +84,12 @@ This option is sticky, since the build properties file path is saved in the ferr
 
 ## `--proj <project_dir>`
 
-Use \<project_dir\> as root (=start) node. Only project XML nodes that are reachable
+Use \<project_dir\>/project.xml as root (=start) node. Only project XML nodes that are reachable
 from this one will be considered. Using this option will switch automagically to init mode
 if needed.
+
+Using the `-q` option (see below) is like using this option with \<project_dir\> specifying
+the corresponding sub directory.
 
 ## `-q`
 
