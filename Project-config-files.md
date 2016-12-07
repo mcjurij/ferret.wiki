@@ -57,7 +57,9 @@ As the "main" target depends on the "bazellib" target, ferret knows that it has 
 the "bazellib" target first.
 
 Reading all project XML is always the first thing ferret does, combined with reading the contents
-of all src directories. From this information a single dependency graph is constructed.
+of all src directories. The relations (sub-tag) from the project.xml files set out a graph having a node
+from every project.xml file and an edge from every sub-tag. Introducing a cycle will be detected and reported
+as an error. From this information a single dependency graph to drive the build is constructed in the next stage.
 
 For static libraries you can set the type to "staticlib". But since using static libraries has
 become _very_ unusual, I see this as a legacy only feature and certainly do not recommend using
