@@ -13,3 +13,5 @@ to load `bazel_example/ferret_html/index.html`.
 The index.html is the root (=start) node of the [projext XML](Project-config-files) structure.
 You can navigate by jumping from one project XML node to the next, or by clicking
 on the source files to see the build dependencies between source files, libraries and executables.
+
+![bazel main XML node](images/bazel_main_node.png)
