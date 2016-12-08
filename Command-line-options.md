@@ -156,7 +156,14 @@ of the contents of the `ferret_html` directory.
 
 ## `--info`
 
-Show info level messages. There are only very few messages on info level.
+Show info level messages. There are only very few messages at info level.
+The most important one informs you about having a header file with the same name _twice_
+during `--init` (and only during init).
+
+    info: include 'foo.h' found more than once, for bar.cpp
+
+Ferret tells you, that there is more than one `foo.h` named file in the include search path
+of bar.cpp.
 
 ## `-v,-vv,-vvv`
 
