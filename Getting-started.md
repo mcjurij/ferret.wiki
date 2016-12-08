@@ -23,7 +23,7 @@ Now copy the tar file over to the bazel example.
 
 Initialize ferret.
 
-    build/bin/ferret --init .
+    build/bin/ferret --info --init .
 
 Build utilizing two processors.
     
@@ -36,7 +36,7 @@ Execute the bazel example:
 This will print "Hello world" and in the next line the current date & time.
 
 Note, that if you'd change a source file (or add/delete a source file), all you had
-to do is the `build/bin/ferret -p 2` to get up-to-date.
+to do is the `build/bin/ferret -p 2` step to get up-to-date.
 
 The configuration to build this example is found in `bazel_example/build/platform_$HOSTNAME.xml`,
 which is the [platform XML configuration](Platform-config), in [three project XML files](Project-config-files)
