@@ -11,4 +11,4 @@ the `src` directory that is alongside the project.xml file and it becomes part o
 
 Ferret is written in C++ and does not use any external library. 
 
-To get started jump to the wiki [home]().
+To get started jump to the wiki [home](https://github.com/mcjurij/ferret/wiki).
