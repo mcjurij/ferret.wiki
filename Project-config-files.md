@@ -32,8 +32,8 @@ The start build/project.xml contains:
     </project>
 
 There is no target defined. Nothing to compile here (no src sub-dir).
-It says it depends on the sub-project "main". The module and name attributes
-are mostly informatory.
+It says it depends on the sub-project "main", located at `<base_dir>/main/project.xml`.
+The module and name attributes are mostly informatory.
 
 main/project.xml contains:
 
@@ -41,15 +41,16 @@ main/project.xml contains:
        <sub name="lib" />
     </project>
 
-It says that all files in main/src have to be compiled to produce the "main" target
-which is of type "executable". Further it depends on the sub-project "lib".
+It says that all files in `<base_dir>/main/src` have to be compiled to produce the "main" target
+which is of type "executable". Further it depends on the sub-project "lib", located at
+`<base_dir>/lib/project.xml`.
 
 lib/project.xml contains:
 
     <project module="bazel_example" name="bazel_lib" target="bazellib" type="library">
     </project>
 
-It says that all files in lib/src have to be compiled to produce the "bazellib" target
+It says that all files in `<base_dir>/lib/src` have to be compiled to produce the "bazellib" target
 which is of type "library", i.e. a shared library. The linker output is libbazellib.so. The lib
 prefix is fixed, but the ".so" extension is set in the platform XML (soext).
 
