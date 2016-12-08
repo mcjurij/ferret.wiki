@@ -35,8 +35,11 @@ and a [build properties file](Build-properties-configuration).
 The option is sticky, since the `<base_dir>/ferret_db` directory tells ferret where the base
 directory is. Default compile mode used is "DEBUG".
 
+I suggest combining `--init` with `--info` to see info level messages during init.
+
 As an init run also creates/updates all dependency files, it might be a good idea
-to parallelize dependency file generation using the `-p <n>` option, see below.
+to parallelize dependency file generation using the `-p <n>` option, when doing
+init the first time with a large source tree.
 
 ## `-M <mode> <base_dir>`
 
