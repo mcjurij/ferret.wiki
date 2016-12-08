@@ -51,3 +51,41 @@ must always have the `-fPIC` compilation flag set (PIC=position independent code
 
 By looking at the bazel example, you'll see that the cppflags are concatenated depending
 on the compile mode and compile trait, while /platform/cppflags are always present.
+
+# Using external includes and libraries
+
+Let's have a look at the ncurses_example (ncurses is a library
+for text user interfaces (TUIs)). Please make sure the ncurses development package is installed.
+After that copy the ferret package over to the ncurses_example (see [getting started](Getting-started)
+on how to create the package) and unpack it.
+
+The include and library paths for the ncurses library are
+the standard include and library paths except if you had installed your own version
+of the ncurses library in a different location. But for the moment we ignore the
+standard paths and pretend we'd have to specify them to be able to use ncurses.
+
+Everything that's external is a tool in the platform XML, like so:
+
+    <tool name="ncurses">
+        <cppflags value=" -DDUMMY_EXAMPLE_DEFINE_FOR_CPP "/>
+        <cflags value=" -DDUMMY_EXAMPLE_DEFINE_FOR_C "/>
+        <incdir value="/usr/include"/>
+        <libdir value="/usr/lib64"/>
+        <lib value="ncurses"/>
+    </tool>
+
+Copy this tool specification over to your platform_$HOSTNAME.xml.
+
+Using it is easy, see `ncurses_example/hello/project.xml`:
+
+    <project module="ncurses_example" name="hello" target="hello_ncurses" type="executable">
+        <usetool name="ncurses" />
+    </project>
+
+Then build. The compile step is:
+
+    /usr/bin/gcc -c -o obj/DEBUG/hello/hello_ncurses.o hello/src/hello_ncurses.c -Wall -g -DDUMMY_EXAMPLE_DEFINE_FOR_C   -Ihello/src  -I/usr/include
+
+The link step is:
+
+    g++ -o bin/DEBUG/hello_ncurses  -g   obj/DEBUG/hello/hello_ncurses.o      -lncurses     -L/usr/lib64
