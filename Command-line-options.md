@@ -41,6 +41,9 @@ As an init run also creates/updates all dependency files, it might be a good ide
 to parallelize dependency file generation using the `-p <n>` option, when doing
 init the first time with a large source tree.
 
+Note that an init run is not(!) a clean run. None of the files that have been generated
+during init or build are deleted (including the *.d files).
+
 ## `-M <mode> <base_dir>`
 
 Initialize ferret by rooting the base directory while also switching the compile mode.
