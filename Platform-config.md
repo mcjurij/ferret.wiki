@@ -89,3 +89,13 @@ Then build. The compile step is:
 The link step is:
 
     g++ -o bin/DEBUG/hello_ncurses  -g   obj/DEBUG/hello/hello_ncurses.o      -lncurses     -L/usr/lib64
+
+# Defines
+
+Use
+
+    <define name="FOO" value="BAR" />
+
+to set a define. Defines can be used using ´${FOO}` or `$(FOO)` style at almost all places (all places
+that make sense). Defines not found are searched in the environment, so `${HOSTNAME}` will give you `$HOSTNAME`
+from the shell.
