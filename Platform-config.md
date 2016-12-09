@@ -96,6 +96,6 @@ Use
 
     <define name="FOO" value="BAR" />
 
-to set a define. Defines can be used using ´${FOO}` or `$(FOO)` style at almost all places (all places
-that make sense). Defines not found are searched in the environment, so `${HOSTNAME}` will give you `$HOSTNAME`
+to set a define. Defines are replaced using `${FOO}` or `$(FOO)` style at almost all places (all places
+that make sense). Defines not found are taken from the environment, so `${HOSTNAME}` will give you `$HOSTNAME`
 from the shell.
