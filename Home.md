@@ -1,5 +1,7 @@
 Welcome to the ferret wiki!
 
+Ferret is a fast and easy to use build system for C and C++. See the [quick introduction](Ferret-Home).
+
 Jump right in and [get started](Getting-started) with the "Hello world" bazel example
 (bazel is a build system by Google). Other wiki pages refer to the bazel example, so it's
 best to start by bootstrapping ferret first and then building the example.
