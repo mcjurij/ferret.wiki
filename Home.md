@@ -13,6 +13,11 @@ for these files are shown together with the bazel example.
 See the list of [command line options](Command-line-options), but note that only the
 `--init`, `-M`, `-p <n>`, `--stop` and `-c` options are important at the beginning.
 
+To some degree, ferret can be extended to work with other files than C/C++ inputs. The
+[extension](Extensions) facility can be used to call external tools like moc or rcc from the Qt framework.
+Or tools like flex or bison, that generate C/C++ code. Note that in case you have
+a very unusual, intricate or special build ferret is not the right tool for you.
+
 For an explanation what's inside the tar file created by
 [`mkpkg.sh`](https://github.com/mcjurij/ferret/blob/master/mkpkg.sh) see the [package](Package)
 description. 
