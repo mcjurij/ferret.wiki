@@ -1,6 +1,6 @@
 Let's take a look at the Qt example to see how extensions work. For this you must have Qt installed.
 We'll be using ferret to build the "application" example that comes with Qt (with Qt 5.7 you'll find 
-it under `Examples/Qt-5.7/widgets/mainwindows/application`.
+it under `Examples/Qt-5.7/widgets/mainwindows/application`).
 
 As you probably know Qt uses (at least) two tools that generate code. One is the meta object compiler
 (moc) and the other one is the resource compile (rcc). For these two we need extensions so that ferret
@@ -86,7 +86,7 @@ Line 57 assign the full path to `SOURCE`
 Line 58 assign base name without extension to `SOURCE_WO_EXTENSION`   
 Line 59 assign base name to `SOURCE_BASENAME`   
 
-Line 62 file_node (aka D node), file that is checked in and not generated, `name="input"` use this name for wiring the dependency  
+Line 62 file_node (aka D node), file that is checked in and not generated (like any other source code file), `name="input"` use this name for wiring the dependency  
 Line 63 file_name `value="${SOURCE}"` use `SOURCE` from line 57 for the file name  
 Line 64 assign_file_name `to="MOC_INPUT"` assign the file name of this node to the `MOC_INPUT` variable  
 Line 65 block `extent="full"` means that this node will be fully ignored by the engine. That's ok since we care about it.  
