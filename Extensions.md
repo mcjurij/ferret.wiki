@@ -64,3 +64,10 @@ Run:
     bin/DEBUG/application
 
 Now we'll have a look at the [platform XML](../blob/master/Qt_example/build/platform_heron64.xml), that is without your changes to it. Please open it in another browser window.
+
+Line 3 - 6: defines that can be used in various places.   
+Line 41 - 53: a tool for Qt. Similar to what we have seen with the [ncurses example](Platform-config#using-external-includes-and-libraries).   
+Line 
+
+
+
