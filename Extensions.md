@@ -87,7 +87,7 @@ Line 58 assign base name without extension to `SOURCE_WO_EXTENSION`
 Line 59 assign base name to `SOURCE_BASENAME`   
 
 Line 62 file_node (aka D node), file that is checked in and not generated, `name="input"` use this name for wiring the dependency  
-Line 63 file_name `value="${SOURCE}"` use `SOURCE` from Line 57 for the file name  
+Line 63 file_name `value="${SOURCE}"` use `SOURCE` from line 57 for the file name  
 Line 64 assign_file_name `to="MOC_INPUT"` assign the file name of this node to the `MOC_INPUT` variable  
 Line 65 block `extent="full"` means that this node will be fully ignored by the engine. That's ok since we care about it.  
 
@@ -107,9 +107,10 @@ can be inserted
 
 Line 85 print, prints `value=...` to standard output for debugging   
 
-"Fair enough", you might say, "but why so complicated?" Problem is: Ferret works on and only on the
-basis of the dependency graph. Hence the only way to extent ferret is to tell it how to create the
-nodes and edges in the graph needed for an extension. 
+"Fair enough", you might say, "but why so complicated?" Problem is: Ferret works on the
+basis of the dependency graph. As a consequence the only way to extent ferret is to tell it how to create the
+nodes and edges in the graph needed for an extension. Extensions can be quite different,
+so flexibility is needed to handle them.  
 
 For the simple case, like this one, i.e one input and one output, you can simple copy & paste and adapt.
 More than one input and one output is still easy since you can add file nodes and connect using the dependency tag.
