@@ -71,10 +71,10 @@ Now we'll have a look at the [platform XML](../blob/master/Qt_example/build/plat
 
 Line 3 - 6: defines that can be used in various places.   
 Line 41 - 53: a tool for Qt. Similar to what we have seen with the [ncurses example](Platform-config#using-external-includes-and-libraries).   
-Line 55 - 86: extension for moc
+Line 55 - 86: extension for moc  
 Line 88 - 118: extension for rcc
 
-To explain extensions we take a close look at the moc extension. An extension has basically three parts:  
+To explain extensions we take a close look at the moc extension, named "qtmoc". An extension has basically three parts:  
 1. selector - what name has the file that the extension reacts upon.  
 2. nodes and dependencies - what are the nodes and dependencies that are needed to show up in the dependency graph.  
 3. replacements - assign values to the variables in the template file.  
