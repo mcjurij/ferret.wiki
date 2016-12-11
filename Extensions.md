@@ -63,4 +63,4 @@ Run:
 
     bin/DEBUG/application
 
-Now we'll have a look at the [platform XML](../ferret/Qt_example/build/platform_heron64.xml), that is without your changes to it.
+Now we'll have a look at the [platform XML](../Qt_example/build/platform_heron64.xml), that is without your changes to it. Please open it in another browser window.
