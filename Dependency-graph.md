@@ -2,7 +2,7 @@ WIP
 
     FERRET
     10 10 DEBUG
-    build/build_batman.properties
+    build/build_XXXXX.properties
     --------------
     1 bazel_example*bazel_lib D lib/src/hello-greet.cpp
     2 bazel_example*bazel_lib D lib/src/hello-greet.h
