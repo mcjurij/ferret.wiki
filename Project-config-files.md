@@ -66,3 +66,8 @@ For static libraries you can set the type to "staticlib". But since using static
 become _very_ unusual, I see this as a legacy only feature and certainly do not recommend using
 it. The ".a" extension is set in the platform XML (staticext).
 
+# Using external libraries with usetool
+
+External libraries like the ncurses library are specified using `usetool name="..."`, where name is the name
+that has been given to the tool in the platform_$HOSTNAME.xml. The
+[ncurses](../blob/master/ncurses_example/hello/project.xml) and [Qt](../blob/master/Qt_example/application/project.xml) examples use `usetool`.
