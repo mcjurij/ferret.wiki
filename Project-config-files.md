@@ -69,7 +69,7 @@ it. The ".a" extension is set in the platform XML (staticext).
 # Using external libraries with usetool
 
 External libraries like the ncurses library are specified using `usetool name="..."`, where name is the name
-that has been given to the tool in the platform_$HOSTNAME.xml. The
+that has been given to the tool in the [platform XML](Platform-config#using-external-includes-and-libraries). The
 [ncurses](../blob/master/ncurses_example/hello/project.xml) and [Qt](../blob/master/Qt_example/application/project.xml) examples use `usetool`.
 
 # Using extensions
