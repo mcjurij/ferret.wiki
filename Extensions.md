@@ -115,8 +115,8 @@ More than one input and one output is still easy since you can add file nodes an
 
 Things are getting tricky with more than one _output_ file. In that case you need so called weak
 nodes. A weak node is used for the "yac" i.e. bison extension, but it's currently in the C++
-source and not in XML form. One could ignore the "unimportant" output files all together, but I don't
-like having files lying around that belong to the build but are not in the graph.
+source and not in XML form. One could ignore the "unimportant" output files all together, but only
+if there isn`t any dependency to these.
 
 I'll come back later and show how to do bison in XML.
 
