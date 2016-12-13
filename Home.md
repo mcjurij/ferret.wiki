@@ -20,7 +20,7 @@ To some degree, ferret can be extended to work with other files than C/C++ input
 Or tools like flex or bison, that generate C/C++ code. Note that in case you have
 a very unusual, intricate or special build ferret is likely not the right tool for you.
 
-In essence ferret is a compromise between the three aspects: ease of use, build performance
+In essence ferret is a compromise between three aspects: ease of use, build performance
 and extensibility, with an emphasis on ease of use and performance. You can't be everything
 to all people, you know.
 
