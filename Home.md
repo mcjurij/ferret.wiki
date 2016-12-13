@@ -20,6 +20,9 @@ To some degree, ferret can be extended to work with other files than C/C++ input
 Or tools like flex or bison, that generate C/C++ code. Note that in case you have
 a very unusual, intricate or special build ferret is likely not the right tool for you.
 
+In essence ferret is a compromise between three: ease of use, performance and extensibility, with
+an emphasis on ease of use and performance. You can't be everything to all people, you know.
+
 For an explanation what's inside the tar file created by
 [`mkpkg.sh`](https://github.com/mcjurij/ferret/blob/master/mkpkg.sh) see the [package](Package)
 description. 
