@@ -10,6 +10,8 @@ its own sub directory and project.xml. Using the sub-tag in a project.xml
 you can refer to another project.xml. Adding a file to the build is simple: You simply put it in
 the `src` directory that is alongside the project.xml file and it becomes part of the build. 
 
+One of the main features of ferret is that you can add a source file without editing any configuration.
+
 Ferret is written in C++ and does not use any external library. 
 
 To get started jump to the wiki [home](https://github.com/mcjurij/ferret/wiki).
