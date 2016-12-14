@@ -46,6 +46,6 @@ If you'd add more subdirectories for more library or executable targets the _onl
 configuration files you need to add are project XML files (and a sub-tag in an existing project.xml referring to them).
 If you add a source file to an existing structure you don't have to add or edit any configuration.
 There is no need to tell ferret dependencies on a source file basis like with most other build systems.
-Ferret eagerly does it for you!
+Ferret eagerly does it for you! No ´--init` run needed.
 
 
