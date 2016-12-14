@@ -12,6 +12,7 @@ the `src` directory that is alongside the project.xml file and it becomes part o
 
 One of the main features of ferret is that you can add a source file without editing any configuration.
 
-Ferret is written in C++ and does not use any external library. 
+Ferret is written in C++ and does not use any external library. Some parts are very C'ish for
+performance reasons, so be warned.
 
 To get started jump to the wiki [home](https://github.com/mcjurij/ferret/wiki).
