@@ -43,5 +43,8 @@ which is the [platform XML configuration](Platform-config), in [three project XM
 and in the [build properties](Build-properties-configuration).
 
 If you'd add more subdirectories to this example for more library or executable targets the _only_ additional
-configuration you'd need to add are project XML files.
+configuration you'd need to add are project XML files. If you add a source file to an existing structure you don't
+have to add or edit any configuration. There is no need to tell ferret dependencies on a source file basis like with
+most other build systems. Ferret eagerly does it for you!
+
 
