@@ -46,7 +46,7 @@ during init or build are deleted (including the *.d files).
 
 ## `-M <mode> <base_dir>`
 
-Initialize ferret by rooting the base directory while also switching the compile mode.
+Initialize ferret by rooting the base directory while also switching the compile mode ("DEBUG", "RELEASE",...).
 For compile modes see the [platform XML file](Platform-config) page. Regarding the
 `<base_dir>/build` directory see `--init` option above. `-M` implies `--init`.
 
