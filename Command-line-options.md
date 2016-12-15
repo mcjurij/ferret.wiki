@@ -26,6 +26,14 @@ Enter an option ferret does not understand to get the list, like `-h`:
 
 # Options list
 
+## No Option given
+
+Ferret will just start the build. You have to do `--init` first if you had
+modified the project XML structure.
+
+During the build you can [see the progress](Build-HTML-output) here. Output
+is also saved in `last_run.txt`.
+
 ## `--init  <base_dir>`
 
 Initialize ferret by rooting the base directory. The directory `<base_dir>/build` must
