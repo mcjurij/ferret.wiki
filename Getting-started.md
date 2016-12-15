@@ -21,6 +21,9 @@ Now copy the tar file over to the bazel example.
     cd bazel_example/
     tar zxvf ferret_build.tgz
 
+Note that the bootstrap step created a `platform_$HOSTNAME.xml` file for you
+which is part of the package.
+
 Initialize ferret.
 
     build/bin/ferret --info --init .
@@ -40,7 +43,7 @@ to do is the `build/bin/ferret -p 2` step to get up-to-date.
 
 The configuration to build this example is found in `bazel_example/build/platform_$HOSTNAME.xml`,
 which is the [platform XML configuration](Platform-config), in [three project XML files](Project-config-files)
-and in the [build properties](Build-properties-configuration).
+and in the [build properties](Build-properties-configuration). 
 
 If you'd add more subdirectories for more library or executable targets the _only_ additional
 configuration files you need to add are project XML files (and a sub-tag in an existing project.xml referring to them).
