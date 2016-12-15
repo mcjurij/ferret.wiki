@@ -29,3 +29,4 @@ For an explanation what's inside the tar file created by
 [`mkpkg.sh`](https://github.com/mcjurij/ferret/blob/master/mkpkg.sh) see the [package](Package)
 description. 
 
+Facebook [Group](https://www.facebook.com/groups/1022315434564848/).
