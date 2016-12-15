@@ -25,6 +25,9 @@ In essence ferret is a compromise between three aspects: ease of use, build perf
 and extensibility, with an emphasis on ease of use and performance. You can't be everything
 to all people, you know.
 
+Ferret is fast since it stores _all_ dependencies in a single [dependency graph](Dependency-graph)
+which it can transform to [HTML](Dependency-HTML-output).
+
 For an explanation what's inside the tar file created by
 [`mkpkg.sh`](https://github.com/mcjurij/ferret/blob/master/mkpkg.sh) see the [package](Package)
 description. 
