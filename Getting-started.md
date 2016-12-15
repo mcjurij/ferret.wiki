@@ -45,8 +45,8 @@ The configuration to build this example is found in `bazel_example/build/platfor
 which is the [platform XML configuration](Platform-config), in [three project XML files](Project-config-files)
 and in the [build properties](Build-properties-configuration). 
 
-If you'd add more subdirectories for more library or executable targets the _only_ additional
-configuration files you need to add are project XML files (and a sub-tag in an existing project.xml referring to them).
+If you'd add a sub directory for an additional library or executable the _only_ additional
+configuration file you need to add is a project XML file (and a sub-tag in an existing project.xml referring to it).
 If you add a source file to an existing structure you don't have to add or edit any configuration.
 There is no need to tell ferret dependencies on a source file basis like with most other build systems.
 Ferret eagerly does it for you! No `--init` run needed.
