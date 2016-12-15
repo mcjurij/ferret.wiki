@@ -22,7 +22,7 @@ Now copy the tar file over to the bazel example.
     tar zxvf ferret_build.tgz
 
 Note that the bootstrap step created a `platform_$HOSTNAME.xml` file for you
-which is part of the package.
+which is part of the package. (the heron64 files are from my machine.)
 
 Initialize ferret.
 
