@@ -1,1 +1,27 @@
-WIP
+# XML Parser
+
+The XML parser knows ASCII only. XML headers are ignored.
+
+# Include Scanner
+
+The `ferret_inc` include scanner scans, for `#include..` directives only. It does
+not evaluate prepocessor ifs, defines and so on. That means for one that includes will
+be found that are not in use (not a problem) and for another that using
+a define instead of a file name on a `#include..` line does not work.
+
+If you rely on this questionable feature you can change `ferret_dep.sh` to call
+g++/gcc instead of `ferret_inc`. This hasn't been tested for a while, though.
+Ferret calls `ferret_dep.sh` for all .cpp, .c, .h files and not only for .cpp, .c files.
+
+If you call gcc for .h files it still assumes you want to have a make style rule
+as a result :-/. Not nice, but not a problem as we are not interested on the target (the file
+name before the : in the *.d files), but in the include dependencies found.
+
+
+# Project XML Structure
+
+You must follow the strict rules for organizing your source: Only _one_ library
+or _one_ executable per project.xml. Files outside of `src` are ignored.
+You can have project.xml files that only refer to other project.xml files without
+a `src` directory.
+
