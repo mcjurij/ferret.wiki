@@ -36,7 +36,7 @@ The file has 3 parts separated by lines with dashes:
 2. nodes  
 3. edges  
 
-Parts 2 and 3 are the graph representation. A node like
+Parts 2 and 3 are the graph representation, also viewable [as HTML](Dependency-HTML-output). A node like
 
     1 bazel_example*bazel_lib D lib/src/hello-greet.cpp
 
