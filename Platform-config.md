@@ -82,7 +82,12 @@ Using it is easy, see `ncurses_example/hello/project.xml`:
         <usetool name="ncurses" />
     </project>
 
-Then build and examine the output. The output of the compile step is:
+Then build by
+    
+    build/bin/ferret --init --info .
+    build/bin/ferret
+
+and examine the output. The output of the compile step is:
 
     /usr/bin/gcc -c -o obj/DEBUG/hello/hello_ncurses.o hello/src/hello_ncurses.c -Wall -g -DDUMMY_EXAMPLE_DEFINE_FOR_C   -Ihello/src  -I/usr/include
 
