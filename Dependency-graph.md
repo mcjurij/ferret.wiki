@@ -71,6 +71,8 @@ may change in the future.
 
 ## Regular Dependencies
 
+Denoted `->`.
+
 The ones mentioned above. They are created e.g. when a file includes another, or a
 link step needs an object. >99% of the dependencies are regular dependencies.
 
@@ -78,8 +80,8 @@ link step needs an object. >99% of the dependencies are regular dependencies.
 
 Denoted `-<`.
 
-If an extension produces more than one output file then a weak dependency goes from the main output for the secondary
-output. That is if the extension is properly configured. During the build, the engine checks whether a weak node has been created (or has been updated) after the call of the extension command.
+If an extension produces more than one, i.e. main, output file then a weak dependency goes from the main output to
+the second output, which must be a weak node and can therefore only connected through a weak dependency. That is, if the extension is properly configured. During the build, the engine checks whether a weak node has been created (or has been updated) after the call of the extension command.
 
 The [Qt example](Extensions) uses the qtmoc and qtrcc extensions, but they do not
 produce more than one ooutput file.
