@@ -36,12 +36,11 @@ The file has 3 parts separated by lines with dashes:
 2. nodes  
 3. edges  
 
-Part 2 und 3 are the graph representation.
-A node like
+Parts 2 and 3 are the graph representation. A node like
 
     1 bazel_example*bazel_lib D lib/src/hello-greet.cpp
 
-has Id = 1, module="bazel_example" from project XML, name="bazel_lib" from project XML, D is the file type
+has node id = 1, module="bazel_example" from project XML, name="bazel_lib" from project XML, D is the file type
 (also called command,since if it is not D it tells the build engine what to do) and
 the file name relative to <base_dir>.
 
@@ -49,7 +48,7 @@ An edge like
 
     1->2
 
-means that 1 depends on two, that is `lib/src/hello-greet.cpp` depends on `lib/src/hello-greet.h`(Id = 2).
+means that 1 depends on two, that is `lib/src/hello-greet.cpp` depends on `lib/src/hello-greet.h`(id = 2).
 This is a regular dependency or simply dependency.
 
 Build in (hard coded) file types are:    
