@@ -26,7 +26,7 @@ in `src` are ignored (I'm thinking of making this optional).
 
 You can have project.xml files that only refer to other project.xml files without
 a `src` directory. You can NOT have a project.xml that has target type "library" or 
-executable and only have .h files in `src`.
+"executable" and only have .h files in `src`.
 
 # Extensions
 
@@ -43,3 +43,6 @@ Ferret does not care about any source file outside of the your source tree (aka 
 like iostream, vector or cstdlib. If an external library gets updated
 (`tool` tag in the plaform_$HOSTNAME.xml) you have to full clean and build.
 
+Ignoring includes that are out of the tree is a conscious decision. My opinion here is
+that the effort of checking time stamps of headers that almost never change is not
+worth it.
