@@ -42,7 +42,7 @@ Parts 2 and 3 are the graph representation. A node like
 
 has node id = 1, module="bazel_example" from project XML, name="bazel_lib" from project XML, D is the file type
 (also called command,since if it is not D it tells the build engine what to do) and
-the file name relative to <base_dir>.
+the file name relative to `<base_dir>`.
 
 An edge like
 
@@ -80,7 +80,8 @@ Denoted `-<`.
 
 If an extension (see the [Qt example](Extensions) which uses the qtmoc and qtrcc extensions)
 creates more than one output file then a weak dependency goes from the main output for the secondary
-output. 
+output. During the build, the engine checks whether a weak node has been created (or has been
+updated) after the call of the extension command.
 
 ## Anti-dependencies
 
