@@ -73,7 +73,7 @@ may change in the future.
 ## Regular Dependencies
 
 The ones mentioned above. They are created e.g. when a file includes another, or a
-link step need an object. 99% of the dependencies are regular dependencies.
+link step needs an object. >99% of the dependencies are regular dependencies.
 
 ## Weak Dependencies
 
