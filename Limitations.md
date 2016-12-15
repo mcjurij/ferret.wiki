@@ -4,7 +4,7 @@ The XML parser knows ASCII only. XML headers are ignored.
 
 # Include Scanner
 
-The `ferret_inc` include scanner scans, for `#include..` directives only. It does
+The `ferret_inc` include scanner looks out for `#include..` directives only. It does
 not evaluate prepocessor ifs, defines and so on. That means for one that includes will
 be found that are not in use (not a problem) and for another that using
 a define instead of a file name on a `#include..` line does not work.
