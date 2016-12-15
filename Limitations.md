@@ -28,4 +28,13 @@ You can have project.xml files that only refer to other project.xml files withou
 a `src` directory. You can NOT have a project.xml that has target type "library" or 
 executable and only have .h files in `src`.
 
+# Extensions
+
+For builds that call tools or do other stuff, that do not follow the "take file then
+produce output" pattern, it will most likely be impossible to use ferret. It all depends
+on the question: "Can the dependency graph structure created by an extension be expressed?".
+
+If it can't be in the XML it might be possible to do it in the C++ code (like with 
+the flex extension). Admittedly that is not easy.
+
 
