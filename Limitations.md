@@ -40,6 +40,6 @@ the flex extension). Admittedly that is not easy.
 # Out of Tree Headers
 
 Ferret does not care about any source file outside of the your source tree (aka "the tree"),
-like iostream, vector or cstdlib. If an update an external library happens
-(`tool` tag in the plaform_$HOSTNAME.xml) you have to clean and rebuild.
+like iostream, vector or cstdlib. If an external library gets updated
+(`tool` tag in the plaform_$HOSTNAME.xml) you have to full clean and build.
 
