@@ -62,7 +62,10 @@ Build in (hard coded) file types are:
 `A` for ar (don't!)  
 others => come from extensions, see the [Qt example](Extensions), where you'll find `qtmoc` and `qtrcc` in the ferret_files.
 
-Currently the flex (`flex`) and bison (`yac`) extensions are also hard coded but this
+As a convention, for the script templates the scheme `ferret_<extension type>.sh.templ` is used. It
+is possible that different extensions use the same script template, though I would not recommend that.
+
+Currently the flex (`flex`) and bison (`yac`) extensions are hard coded but this
 may change in the future.
 
 # Dependency Types
