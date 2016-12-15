@@ -37,4 +37,9 @@ on the question: "Can the dependency graph structure created by an extension be 
 If it can't be in the XML it might be possible to do it in the C++ code (like with 
 the flex extension). Admittedly that is not easy.
 
+# Out of Tree Headers
+
+Ferret does not care about any source file outside of the your source tree (aka "the tree"),
+like iostream, vector or cstdlib. If an update an external library happens
+(`tool` tag in the plaform_$HOSTNAME.xml) you have to clean and rebuild.
 
