@@ -84,7 +84,8 @@ If an extension produces more than one, i.e. main, output file then weak depende
 the secondary output nodes, which must be weak nodes and can therefore only be connected through weak dependencies. That is, if the extension is properly configured. During the build, the engine checks whether a weak node has been created (or has been updated) after the call of the extension command.
 
 The [Qt example](Extensions) uses the qtmoc and qtrcc extensions, but they do not
-produce more than one ooutput file.
+produce more than one output file. The file names after qtmoc and qtrcc in the ferret_files file
+are the only ones created and thus the main output files.
 
 ## Anti-dependencies
 
