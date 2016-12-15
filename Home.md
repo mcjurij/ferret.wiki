@@ -19,6 +19,7 @@ To some degree, ferret can be extended to work with other files than C/C++ input
 [extension](Extensions) facility can be used to call external tools like moc or rcc from the Qt framework.
 Or tools like flex or bison, that generate C/C++ code. Note that in case you have
 a very unusual, intricate or special build ferret is likely not the right tool for you.
+See [limitations](Limitations).
 
 In essence ferret is a compromise between three aspects: ease of use, build performance
 and extensibility, with an emphasis on ease of use and performance. You can't be everything
