@@ -33,8 +33,9 @@ Your tree should look like this:
     Qt_example/application/src/mainwindow.cpp
     Qt_example/application/src/images/...
 
-Open your platform_$HOSTNAME.xml and add `-std=gnu++11` to the cppflags, and change
--fPIE to -fPIC in the QT_CPPFLAGS (wasn't needed for Qt 5.3, other versions I don't know).
+Open the `platform_$HOSTNAME.xml` and set `QT_BASEDIR` to point to your Qt installation.
+In case you have a recent Qt version, please add `-std=gnu++11` to the cppflags value, and change
+-fPIE to -fPIC in the `QT_CPPFLAGS` (is needed for Qt 5.7, wasn't needed for Qt 5.3, other versions I don't know).
 
 Initialize:
 
