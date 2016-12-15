@@ -12,7 +12,7 @@ the entire `images` folder to `Qt_example/application/src`, as well. Copy ferret
 untar it, and remove it. Now overwrite `Qt_example/build/platform_$HOSTNAME.xml` with my version
 `Qt_example/build/platform_heron64.xml`.
 
-Your tree should look like this:
+Your tree should look like this, as always replace `$HOSTNAME` with your host name:
 
     Qt_example/build/bin/ferret
     Qt_example/build/bin/ferret_inc
