@@ -1,4 +1,8 @@
-WIP
+# Files and Dependencies
+
+Let's have a look at the bazel example to understand dependencies. Ferret stores files and dependencies
+in `<base_dir>/ferret_db/build/ferret_files` (the `build` part depends on the root project XML,
+see the `--proj` command line option).
 
     FERRET
     10 10 DEBUG
@@ -26,3 +30,59 @@ WIP
     8->10
     9->3
     10->5
+
+The file has 3 parts separated by lines with dashes:  
+1. header  
+2. nodes  
+3. edges  
+
+Part 2 und 3 are the graph representation.
+A node like
+
+    1 bazel_example*bazel_lib D lib/src/hello-greet.cpp
+
+has Id = 1, module="bazel_example" from project XML, name="bazel_lib" from project XML, D is the file type
+(also called command,since if it is not D it tells the build engine what to do) and
+the file name relative to <base_dir>.
+
+An edge like
+
+    1->2
+
+means that 1 depends on two, that is `lib/src/hello-greet.cpp` depends on `lib/src/hello-greet.h`(Id = 2).
+This is a regular dependency or simply dependency.
+
+Build in (hard coded) file types are:    
+`D` for all user files (i.e. the files you check in), D stands for data  
+`Cpp` for calling the C++ compiler  
+`C` for calling the C compiler  
+`L` for calling the linker to produce a shared library  
+`X` for calling the linker to produce an executable  
+`W` for a weak node (see below)  
+`A` for ar (don't!)  
+others => come from extensions, see the [Qt example](Extensions), where you'll find `qtmoc` and `qtrcc` in the ferret_files.
+
+Currently the flex (`flex`) and bison (`yac`) extensions are also hard coded but this
+may change in the future.
+
+# Dependency Types
+
+## Regular Dependencies
+
+The ones mentioned above. They are created e.g. when a file includes another, or a
+link step need an object. 99% of the dependencies are regular dependencies.
+
+## Weak Dependencies
+
+Denoted `-<`.
+
+If an extension (see the [Qt example](Extensions) which uses the qtmoc and qtrcc extensions)
+creates more than one output file then a weak dependency goes from the main output for the secondary
+output. 
+
+## Anti-dependencies
+
+Denoted `-X`.
+
+The are used to remember a cycle in the dependency graph detected in a previous run.
+They are _only_ created by circular includes, so they are very rare.
