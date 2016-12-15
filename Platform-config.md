@@ -86,13 +86,13 @@ Then build and examine the output. The output of the compile step is:
 
     /usr/bin/gcc -c -o obj/DEBUG/hello/hello_ncurses.o hello/src/hello_ncurses.c -Wall -g -DDUMMY_EXAMPLE_DEFINE_FOR_C   -Ihello/src  -I/usr/include
 
-The `-I/usr/include` comes from usetool.
+Where `-I/usr/include` comes from usetool.
 
-And the output of link step is:
+And the output of the link step is:
 
     g++ -o bin/DEBUG/hello_ncurses  -g   obj/DEBUG/hello/hello_ncurses.o      -lncurses     -L/usr/lib64
 
-The `-lncurses` and `-L/usr/lib64` come from usetool.
+Where `-lncurses` and `-L/usr/lib64` come from usetool.
 
 # Defines
 
