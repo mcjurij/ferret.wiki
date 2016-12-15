@@ -18,7 +18,7 @@ Your tree should look like this:
     Qt_example/build/bin/ferret_inc
     Qt_example/build/platform_heron64.xml
     Qt_example/build/platform_$HOSTNAME.xml
-    Qt_example/build/build_heron64.properties
+    Qt_example/build/build_$HOSTNAME.properties
     Qt_example/build/ferret_dep.sh
     Qt_example/build/script_templ/...
     Qt_example/build/script_templ/ferret_qtrcc.sh.templ
@@ -27,17 +27,11 @@ Your tree should look like this:
     Qt_example/build/script_templ/...
     Qt_example/build/project.xml
     Qt_example/application/project.xml
-    Qt_example/application/src/mainwindow.h
     Qt_example/application/src/application.qrc
-    Qt_example/application/src/mainwindow.cpp
-    Qt_example/application/src/images
-    Qt_example/application/src/images/open.png
-    Qt_example/application/src/images/cut.png
-    Qt_example/application/src/images/paste.png
-    Qt_example/application/src/images/save.png
-    Qt_example/application/src/images/copy.png
-    Qt_example/application/src/images/new.png
     Qt_example/application/src/main.cpp
+    Qt_example/application/src/mainwindow.h
+    Qt_example/application/src/mainwindow.cpp
+    Qt_example/application/src/images/...
 
 Open your platform_$HOSTNAME.xml and add `-std=gnu++11` to the cppflags, and change
 -fPIE to -fPIC in the QT_CPPFLAGS (wasn't needed for Qt 5.3, other versions I don't know).
