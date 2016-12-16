@@ -8,7 +8,7 @@ knows how to call them.
 
 Navigate to the Examples/Qt-5.7/widgets/mainwindows/application (depending on your Qt version) directory
 and copy the *.qrc, *.h and *.cpp files over to `Qt_example/application/src`. Copy
-the entire `images` folder to `Qt_example/application/src`, as well. Copy ferret_build.tgz to `Qt_example`
+the entire `images` folder to `Qt_example/application/src/images`, as well. Copy ferret_build.tgz to `Qt_example`
 untar it, and remove it. Now overwrite `Qt_example/build/platform_$HOSTNAME.xml` with my version
 `Qt_example/build/platform_heron64.xml`.
 
@@ -33,7 +33,8 @@ Your tree should look like this, as always replace `$HOSTNAME` with your host na
     Qt_example/application/src/mainwindow.cpp
     Qt_example/application/src/images/...
 
-Open the `platform_$HOSTNAME.xml` and set `QT_BASEDIR` to point to your Qt installation.
+Open the `platform_$HOSTNAME.xml` and set `QT_BASEDIR` to point to your Qt installation. You can
+use an absolute path or ${HOME}.
 In case you have a recent Qt version, please add `-std=gnu++11` to the cppflags value, and change
 -fPIE to -fPIC in the `QT_CPPFLAGS` (is needed for Qt 5.7, wasn't needed for Qt 5.3, other versions I don't know).
 
@@ -41,6 +42,8 @@ Initialize:
 
     cd Qt_example
     build/bin/ferret --info --init .
+
+Ignore warnings about missing headers.
 
 Build:
 

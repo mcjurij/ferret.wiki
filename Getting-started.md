@@ -28,6 +28,8 @@ Initialize ferret.
 
     build/bin/ferret --info --init .
 
+Just ignore warnings about missing (out of tree) headers.
+
 Build utilizing two processors.
     
     build/bin/ferret -p 2

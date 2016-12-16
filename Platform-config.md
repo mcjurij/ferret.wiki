@@ -55,7 +55,8 @@ on the compile mode and compile trait, while /platform/cppflags are always prese
 # Using external includes and libraries
 
 Let's have a look at the ncurses_example (ncurses is a library
-for text user interfaces (TUIs)). Please make sure the ncurses development package is installed.
+for text user interfaces (TUIs)). Please make sure the ncurses development package is installed
+(for deb based that would be `apt-get install ncurses-dev`).
 After that copy the ferret package over to the ncurses_example (see [getting started](Getting-started)
 on how to create the package) and unpack it.
 
@@ -74,7 +75,7 @@ Everything that's external is a tool in the platform XML, like so:
         <lib value="ncurses"/>
     </tool>
 
-Copy this tool specification over to your platform_$HOSTNAME.xml.
+Copy this tool specification over to your `platform_$HOSTNAME.xml`.
 
 Using it is easy, see `ncurses_example/hello/project.xml`:
 
@@ -100,7 +101,7 @@ And the output of the link step is:
 Where `-lncurses` and `-L/usr/lib64` come from usetool.
 
 I am planning to extend the tool tag, with something like
-`<sync method="rsync" source="srv_name..."  target="local_directory" ../>` so that external libraries are copied
+`<sync use="rsync" source="srv_name..."  target="local_directory" ../>` so that external libraries are copied
 over from a central server. This would generate a script to call rsync, which is a file copy tool that works
 with checksums to avoid unnecessary copying.
 
