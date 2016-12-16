@@ -110,6 +110,7 @@ so flexibility is needed to handle them.
 
 For the simple case, like this one, i.e one input and one output, you can simple copy & paste and adapt.
 More than one input and one output is still easy since you can add file nodes and connect using the dependency tag.
+![extension](images/ext_graph_simple.png)
 
 Things are getting tricky with more than one _output_ file. In that case you need so called
 weak nodes and [weak dependencies](Dependency-graph#weak-dependencies). A weak node is used for the "yac" i.e. bison extension, but that one is currently hard coded and not in XML form. One could ignore the "unimportant" output files all together, but if and only if there isn`t any dependency to these.
