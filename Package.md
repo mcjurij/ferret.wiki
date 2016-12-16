@@ -17,7 +17,7 @@ The engine.
 
 ### build/bin/ferret_inc
 
-Dependency (*.d) file generator. Reads C/C++ files and recognizes `#include` directives. Called via `ferret_dep.sh` script.
+Dependency (*.d) file generator. Reads C/C++ files and recognizes `#include` directives. Called via `ferret_dep.sh` script. See also [limits](Limitations#include-scanner) of ferret_inc.
 
 ### build/platform_$HOSTNAME.xml
 
