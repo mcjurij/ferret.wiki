@@ -114,5 +114,10 @@ More than one input and one output is still easy since you can add file nodes an
 Things are getting tricky with more than one _output_ file. In that case you need so called
 weak nodes and [weak dependencies](Dependency-graph#weak-dependencies). A weak node is used for the "yac" i.e. bison extension, but that one is currently hard coded and not in XML form. One could ignore the "unimportant" output files all together, but if and only if there isn`t any dependency to these.
 
+For every output file besides the main output from the extension node you need a weak node.
+![extension](images/ext_graph.png)
+These are typically header files. Weak nodes don't block anything, we want them to be seen by the include
+manager.
+
 I'll come back later and show how to do bison in XML.
 
