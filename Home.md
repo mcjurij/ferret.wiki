@@ -9,7 +9,7 @@ Jump right in and [get started](Getting-started) with the "Hello world" bazel ex
 best to start by bootstrapping ferret first and then building the example.
 
 One [platform](Platform-config) and multiple [project](Project-config-files) XML files are needed
-together with [build properties](Build-properties-configuration) to drive a build. Templates
+together with [build properties](Build-properties-configuration) to drive a build. Examples
 for these files are shown together with the bazel example.
 
 See the list of [command line options](Command-line-options), but note that only the
