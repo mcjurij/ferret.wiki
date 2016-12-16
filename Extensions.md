@@ -8,7 +8,7 @@ knows how to call them.
 
 Navigate to the Examples/Qt-5.7/widgets/mainwindows/application (depending on your Qt version) directory
 and copy the *.qrc, *.h and *.cpp files over to `Qt_example/application/src`. Copy
-the entire `images` folder to `Qt_example/application/src`, as well. Copy ferret_build.tgz to `Qt_example`
+the entire `images` folder to `Qt_example/application/src/images`, as well. Copy ferret_build.tgz to `Qt_example`
 untar it, and remove it. Now overwrite `Qt_example/build/platform_$HOSTNAME.xml` with my version
 `Qt_example/build/platform_heron64.xml`.
 
