@@ -55,7 +55,8 @@ on the compile mode and compile trait, while /platform/cppflags are always prese
 # Using external includes and libraries
 
 Let's have a look at the ncurses_example (ncurses is a library
-for text user interfaces (TUIs)). Please make sure the ncurses development package is installed.
+for text user interfaces (TUIs)). Please make sure the ncurses development package is installed
+(for deb based that would be `apt-get install ncurses-dev`).
 After that copy the ferret package over to the ncurses_example (see [getting started](Getting-started)
 on how to create the package) and unpack it.
 
