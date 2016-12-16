@@ -100,10 +100,8 @@ And the output of the link step is:
 
 Where `-lncurses` and `-L/usr/lib64` come from usetool.
 
-I am planning to extend the tool tag, with something like
-`<sync use="rsync" source="srv_name..."  target="local_directory" ../>` so that external libraries are copied
-over from a central server. This would generate a script to call rsync, which is a file copy tool that works
-with checksums to avoid unnecessary copying.
+Within the `tool` tag, the `sync` tag can be used to copy external libraries over from a central server
+`<sync use="rsync" source="srv_name..."  target="local_directory" ../>`. This calls the `build/ferret_sync_rsync.sh` script to call rsync, which is a file copy tool that works with checksums to avoid unnecessary copying.
 
 
 # Defines
