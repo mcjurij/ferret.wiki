@@ -53,4 +53,6 @@ If you add a source file to an existing structure you don't have to add or edit 
 There is no need to tell ferret dependencies on a source file basis like with most other build systems.
 Ferret eagerly does it for you! No `--init` run needed.
 
-
+For a little assistance there are q&d scripts for [libraries](../blob/master/new_library.pl) and
+[executables](../blob/master/new_executable.pl). These script create `project.xml` files and directories
+for you. For `new_library.pl` you need to install the Perl file slurp module.
