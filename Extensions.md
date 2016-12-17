@@ -1,3 +1,5 @@
+# Use Extensions
+
 Let's take a look at the Qt example to see how extensions work. For this you must have Qt installed.
 We'll be using ferret to build the "application" example that comes with Qt (with Qt 5.7 you'll find 
 it under `Examples/Qt-5.7/widgets/mainwindows/application`).
@@ -58,6 +60,8 @@ Run:
 The extensions are used in the [project XML](../blob/master/Qt_example/application/project.xml). Every
 extension has it's own tag, and their names must be unique. Attributes are used to select the file
 (name=...) and to pass arguments (rcc_name=...).
+
+# Configure Extensions
 
 Now we'll have a look at the [platform XML](../blob/master/Qt_example/build/platform_heron64.xml), that is without your changes to it. Please open it in another browser window.
 
