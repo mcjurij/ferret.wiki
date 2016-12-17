@@ -55,4 +55,6 @@ Ferret eagerly does it for you! No `--init` run needed.
 
 For a little assistance there are q&d scripts for [libraries](../blob/master/new_library.pl) and
 [executables](../blob/master/new_executable.pl). These script create `project.xml` files and directories
-for you. For `new_library.pl` you need to install the Perl file slurp module.
+for you. For `new_library.pl` you need to install the Perl file slurp module (`yum install perl-File-Slurp`
+or `aptitude install libfile-slurp-perl`).
+
