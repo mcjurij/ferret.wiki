@@ -35,13 +35,14 @@ produce output" pattern, it will most likely be impossible to use ferret. It all
 on the question: "Can the dependency graph structure created by an extension be expressed?".
 
 If it can't be in the XML it might be possible to do it in the C++ code (like with 
-the flex extension). Admittedly that is not easy.
+the flex extension. It wouldn't be needed for flex, it just was there before the XML extension
+mechanism existed). Admittedly that is not easy.
 
 # Out of Tree Headers
 
-Ferret does not care about any source file outside of the your source tree (aka "the tree"),
+Ferret does not care about any header source file outside of the your source tree (aka "the tree"),
 like iostream, vector or cstdlib. If an external library gets updated
-(`tool` tag in the plaform_$HOSTNAME.xml) you have to full clean and build.
+(`tool` tag in the plaform_$HOSTNAME.xml) you have to do a full clean and build.
 
 Ignoring includes that are out of the tree is a conscious decision. My opinion here is
 that the effort of checking time stamps of headers that almost never change is not
