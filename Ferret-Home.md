@@ -4,7 +4,7 @@ A project with roughly 2100 C++ compilation units (i.e. *.cpp files) is build in
 8 core machine. When the build is up to date, the answer to the question "what do I have to build now?"
 is given in about 1 second (when the file system cache is hot) for the same amount of files.
 
-Ferret reads its configuration from very simple XML files. One with global options (compiler flags,
+Ferret reads its configuration from very simple [XML](Why-XML%3F) files. One with global options (compiler flags,
 external libraries etc.) and one for each directory (project.xml). Every executable or library has
 its own sub directory and project.xml. Using the sub-tag in a project.xml
 you can refer to another project.xml. Adding a file to the build is simple: You simply put it in
