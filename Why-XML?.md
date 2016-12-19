@@ -12,5 +12,5 @@ Regardless of configuration file formats I tried to make the simple things easy,
 bunch of C/C++ files, and the complicated ones possible, i.e. have configurable extensions like moc from Qt.
 
 Note that ferret sacrifices flexibility for easy of use. You have to follow strict rules
-(it is sometimes called the "convention over configuration" approach") how to organize the tree,
-plus it runs under Linux only.
+(it is sometimes called the "convention over configuration" approach, AFAIK) how to organize the tree.
+Plus it runs under Linux only.
