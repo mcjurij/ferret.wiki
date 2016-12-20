@@ -1,6 +1,8 @@
 # XML Parser
 
-The XML parser knows ASCII only. XML headers are ignored.
+The XML parser knows ASCII only. XML headers are ignored. Supporting a bazillion number
+of encodings like full XML parsers do would impact performance and not have much, if any,
+practical advantage.
 
 # Include Scanner
 
