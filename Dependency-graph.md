@@ -31,7 +31,7 @@ see the `--proj` command line option).
     9->3
     10->5
 
-The file has 3 parts separated by lines with dashes:  
+The file has 3 parts separated by dashed lines with:  
 1. header  
 2. nodes  
 3. edges  
@@ -48,8 +48,9 @@ An edge like
 
     1->2
 
-means that 1 depends on two, that is `lib/src/hello-greet.cpp` depends on `lib/src/hello-greet.h`(id = 2).
-This is a regular dependency or simply dependency.
+means that 1 depends on 2, that is `lib/src/hello-greet.cpp` (id = 1) depends on `lib/src/hello-greet.h`(id = 2).
+This is a regular dependency or simply dependency. If 2 is newer than 1, all nodes dominated by 1 become a target.
+1 dominates 7, 6 and 8. 6 and 8 via transitive closure.
 
 Build in (hard coded) file types are:    
 `D` for all user files (i.e. the files you check in), D stands for data  
