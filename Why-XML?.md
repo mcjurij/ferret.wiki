@@ -1,7 +1,8 @@
 # Why XML?
 
 I've been asked a couple of times why it is using XML for the configuration. Well, the only
-reason is that I have to be compatible with an existing system. Given a choice, I wouldn't have chosen XML myself.
+reason is that I have to be compatible with an existing system. Given a choice, I wouldn't have chosen
+XML myself, though mainly for aesthetic reasons.
 
 Consider, however, that this is _only_ a format. The input file _format_ is not the most important 
 decision when I'd pick one over the other. What you can actually do with it and how matters more.
