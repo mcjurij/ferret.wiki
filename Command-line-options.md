@@ -140,6 +140,12 @@ Write a list of headers to ignore to a file named `ferret_ignhdr`. Without
 this list ferret warns you about headers located out of the tree again and again
 (like stdio.h or vector).
 
+Ferret considers all source files with unmet dependencies "unsatisfied" as long
+as either the missing header is listed in the `ferret_ignhdr` list or is present
+is the tree. This means that ferret will check again and again
+if dependencies of unsatisfied files can be found, so for a larger tree `--ignhdr`
+prevents these unnecessary checks.
+
 ## `--scfs`
 
 Support crappy file systems, having imprecise time stamps. Typically NFS. Proper
