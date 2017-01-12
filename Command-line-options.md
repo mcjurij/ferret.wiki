@@ -146,6 +146,9 @@ is the tree. This means that ferret will check again and again
 if dependencies of unsatisfied files can be found, so for a larger tree `--ignhdr`
 prevents these unnecessary checks.
 
+Use `--ignhdr` only *once* and use it wisely. Typically only a single time when setting up the
+project. Using `--ignhdr` every time you call ferret will break the dependency analysis.
+
 ## `--scfs`
 
 Support crappy file systems, having imprecise time stamps. Typically NFS. Proper
