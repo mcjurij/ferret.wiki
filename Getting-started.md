@@ -1,6 +1,6 @@
 Please execute all of the following in a single terminal/shell.
 
-Download the master branch zip.
+Download the master branch zip if you have a gcc 7.x, the last release if your gcc is older.
 
     unzip ferret-master.zip
     cd ferret-master
